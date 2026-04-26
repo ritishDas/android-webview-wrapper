@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="/static/cache/favicon_50x50.webp" />
+  <link href="/static/style.css" rel="stylesheet" />
+  <link href="/static/style2.css" rel="stylesheet" />
+  <title>Gardener: The Mini Web Framework</title>
+</head>
+
+<body class='bg-secondary'>
+
+  <div class='hidden' id='fileName'>_settings</div>
+
+    <div class='flex justify-center text-primary items-center w-screen h-screen bg-secondary fixed z-2 loaderContainer'>
+      
+  <div class='loader'> </div>
+
+    </div>
+
+  <div class='notification'></div>
+
+  <div id='main' >
+      <nav class='bg-accent text-primary flex justify-between px-5 items-center'>
+
+  <a href='/' class='block text-center text-2xl py-4 font-extrabold'>MARG</a >
+
+  <a href="/settings">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-settings"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065" /><path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /></svg>
+
+  </a>
+</nav>
+
+
+
+
+
+
+      <div class='flex flex-col p-10 items-center gap-3'>
+  <div class='flex justify-center items-center p-10 border-3 rounded-full border-primary w-30 h-30 text-main-text font-bold'>
+    <span class='text-5xl'>
+   RD 
+    </span>
+  </div>
+
+  <h2 class='font-bold text-2xl text-main-text'>Ritish Das</h2>
+  <span class='text-muted-text'>ritishdas116@gmail.com</span>
+
+</div>
+
+      <div class='m-4 bg-accent rounded-lg flex gap-4 p-4 justify-between items-center'>
+  <span class='text-primary'>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="moonicon icon-tabler icons-tabler-outline icon-tabler-moon"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008" /></svg>
+
+  </span>
+  <span class='flex flex-col'>
+  <span class='text-main-text text-xl font-bold'>Night Mode</span>
+    <span class='text-muted-text'>Ease eye strain at night</span>
+  </span>
+
+  <div class='dynamicSlider1'> </div>
+</div>
+
+  <div class='m-4 bg-accent rounded-xl p-5 flex gap-5'>
+    <div class='p-2 rounded-lg bg-orange-100 text-orange-800 w-10 h-10 flex justify-center items-center'>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-clipboard"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2" /><path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2" /></svg>
+
+    </div>
+
+  <div>
+    <h2 class='font-bold text-xl text-main-text'>My Assessments</h2>
+    <p class='text-muted-text'>4 Completed</p>
+  </div>
+    
+  </div>
+
+  <div class='m-4 bg-accent rounded-xl p-5 flex gap-5'>
+    <div class='p-2 rounded-lg bg-orange-100 text-orange-800 w-10 h-10 flex justify-center items-center'>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-clipboard"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2" /><path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2" /></svg>
+
+    </div>
+
+  <div>
+    <h2 class='font-bold text-xl text-main-text'>Career Matches</h2>
+    <p class='text-muted-text'>4 Recommendations</p>
+  </div>
+    
+  </div>
+
+    
+  <div class='m-4 bg-primary rounded-xl p-5 flex gap-5'>
+    <div class='p-2 rounded-lg bg-orange-100 text-orange-800 w-10 h-10 flex justify-center items-center'>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-clipboard"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2" /><path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2" /></svg>
+
+    </div>
+
+  <div>
+    <h2 class='font-bold text-xl text-white'>My Roadmap</h2>
+    <p class='text-white'>Personalised Journey</p>
+  </div>
+    
+  </div>
+
+
+
+  <div class='m-4 bg-red-800 rounded-xl p-5 flex gap-5'>
+    <div class='p-2 rounded-lg bg-orange-100 text-orange-800 w-10 h-10 flex justify-center items-center'>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-clipboard"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2" /><path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2" /></svg>
+
+    </div>
+
+  <div>
+    <h2 class='font-bold text-xl text-white'>Logout</h2>
+    <!-- <p class='text-white'>Personalised Journey</p> -->
+  </div>
+    
+  </div>
+
+
+
+    </div>
+
+</body>
+
+  <script type='module' src='/static/bundle/bundle._settings.js'></script>
+  
+
+</html>

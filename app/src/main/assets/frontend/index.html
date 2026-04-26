@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="/static/cache/favicon_50x50.webp" />
+  <link href="/static/style.css" rel="stylesheet" />
+  <link href="/static/style2.css" rel="stylesheet" />
+  <title>Gardener: The Mini Web Framework</title>
+</head>
+
+<body class='bg-secondary'>
+
+  <div class='hidden' id='fileName'>_</div>
+
+    <div class='flex justify-center text-primary items-center w-screen h-screen bg-secondary fixed z-2 loaderContainer'>
+      
+  <div class='loader'> </div>
+
+    </div>
+
+  <div class='notification'></div>
+
+  <div id='main' >
+      <nav class='bg-accent text-primary flex justify-between px-5 items-center'>
+
+  <a href='/' class='block text-center text-2xl py-4 font-extrabold'>MARG</a >
+
+  <a href="/settings">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-settings"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065" /><path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /></svg>
+
+  </a>
+</nav>
+
+
+
+
+
+
+      <div class='flex p-10 justify-between bg-secondary text-main-text items-center '>
+  <div>
+  <h2 class='text-2xl text-main-text font-bold my-8'>Welcome Back, Ritish</h2>
+  <span class=' text-muted-text text-md'>Your light is growing stronger</span>
+  </div>
+
+  <div class='flex flex-col shrink-0 w-20 h-20 justify-center items-center rounded-full border-5 border-primary text-primary p-2'>
+    <span class='font-bold text-xl'> 75% </span>
+    <span class='text-xs'>Clarity</span>
+  </div>
+
+</div>
+
+  <div class='quote m-6 bg-accent rounded-lg text-main-text p-5'>
+   <p class='text-primary text-lg font-bold'>99</p> 
+    <p>"The path is not a line but a series of sunlit openings in the world of our ambition"</p>
+
+    <span class='text-primary text-lg'>MORNING REFLECTION</span>
+  </div>
+
+      <div class='m-6 mt-15' >
+  <span class='flex justify-between my-5'>
+ <h2 class='text-xl font-bold text-main-text'>Your Pathways</h2> 
+    <span class='text-primary font-bold'>4 ACTIVE</span>
+  </span>
+
+
+<div class='flex flex-col gap-5'>
+  
+  <div class='flex flex-col items-center bg-accent rounded-xl p-5'>
+  <div class='flex gap-4 items-start'>
+    <div class='text-orange-800 bg-orange-100 rounded-full font-extrabold p-4 flex justify-center items-center'>
+      <svg class="eye" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path><path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6"></path></svg> 
+    </div>
+
+    <div>
+      <h2 class='font-bold text-xl mb-2 text-main-text'>Passion Discovery</h2>
+      <p class='text-muted-text'>Uncover the innate joys that drive your creative engine</p>
+    </div>
+
+    
+  </div>
+
+  <button class='bg-primary text-white mt-5 rounded-lg px-5 py-3 w-full'>DISCOVER YOUR PATH</button>
+  
+</div>
+
+
+
+  <div class='flex flex-col items-center bg-accent rounded-xl p-5'>
+  <div class='flex gap-4 items-start'>
+    <div class='text-orange-800 bg-orange-100 rounded-full font-extrabold p-4 flex justify-center items-center'>
+      <svg class="eye" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path><path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6"></path></svg> 
+    </div>
+
+    <div>
+      <h2 class='font-bold text-xl mb-2 text-main-text'>Passion Discovery</h2>
+      <p class='text-muted-text'>Uncover the innate joys that drive your creative engine</p>
+    </div>
+
+    
+  </div>
+
+  <button class='bg-primary text-white mt-5 rounded-lg px-5 py-3 w-full'>DISCOVER YOUR PATH</button>
+  
+</div>
+
+
+
+  <div class='flex flex-col items-center bg-accent rounded-xl p-5'>
+  <div class='flex gap-4 items-start'>
+    <div class='text-orange-800 bg-orange-100 rounded-full font-extrabold p-4 flex justify-center items-center'>
+      <svg class="eye" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path><path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6"></path></svg> 
+    </div>
+
+    <div>
+      <h2 class='font-bold text-xl mb-2 text-main-text'>Passion Discovery</h2>
+      <p class='text-muted-text'>Uncover the innate joys that drive your creative engine</p>
+    </div>
+
+    
+  </div>
+
+  <button class='bg-primary text-white mt-5 rounded-lg px-5 py-3 w-full'>DISCOVER YOUR PATH</button>
+  
+</div>
+
+</div>
+
+
+  <div class='flex flex-col items-center bg-accent rounded-xl p-5'>
+  <div class='flex gap-4 items-start'>
+    <div class='text-orange-800 bg-orange-100 rounded-full font-extrabold p-4 flex justify-center items-center'>
+      <svg class="eye" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path><path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6"></path></svg> 
+    </div>
+
+    <div>
+      <h2 class='font-bold text-xl mb-2 text-main-text'>Passion Discovery</h2>
+      <p class='text-muted-text'>Uncover the innate joys that drive your creative engine</p>
+    </div>
+
+    
+  </div>
+
+  <button class='bg-primary text-white mt-5 rounded-lg px-5 py-3 w-full'>DISCOVER YOUR PATH</button>
+  
+</div>
+
+</div>
+
+</div>
+
+
+
+      <nav class='text-white'>
+  bottom navbar
+</nav>
+
+
+    </div>
+
+</body>
+
+  <script type='module' src='/static/bundle/bundle._.js'></script>
+  
+
+</html>
